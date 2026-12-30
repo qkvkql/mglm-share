@@ -1,1 +1,1 @@
-初次发布之后，每次直接使用 surge publish 更新即可
+初次发布之后，每次直接在surge根目录使用 surge publish 更新即可
